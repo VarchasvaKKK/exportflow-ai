@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-wide ignores
+.env.*
+!.env.example
+frontend/.env.local
+node_modules/
+.next/
+out/
+.vscode/
+.DS_Store
+Thumbs.db
